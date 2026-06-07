@@ -1,6 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
-from scipy.stats import chi2
+from scipy.stats import chi2  
 
 # ── Constants ──────────────────────────────────────────────────────────────────
 a     = 13       # multiplier
@@ -28,7 +28,7 @@ ax.set_ylabel("Frequency")
 ax.set_title("Histogram of Pseudo-random Sequence")
 ax.grid(True, alpha=0.4)
 plt.tight_layout()
-plt.savefig("/mnt/user-data/outputs/random_histogram.png", dpi=150)
+plt.savefig("./random_histogram.png", dpi=150)
 plt.show()
 
 # ── Chi-square test ────────────────────────────────────────────────────────────
